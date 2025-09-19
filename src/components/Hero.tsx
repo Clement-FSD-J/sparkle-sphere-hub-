@@ -54,7 +54,7 @@ const Hero = () => {
     // Create a simple resume download
     const link = document.createElement('a');
     link.href = '#'; // Replace with actual resume URL
-    link.download = 'Alex_Chen_Resume.pdf';
+    link.download = '22EC019(FINAL)(1).pdf';
     link.click();
   };
 
@@ -83,11 +83,11 @@ const Hero = () => {
             </motion.div>
 
             <motion.h1 variants={itemVariants} className="hero-title mb-6">
-              Alex Chen
+              Clement J
             </motion.h1>
 
             <motion.p variants={itemVariants} className="hero-subtitle mb-8">
-              Creative Developer & UI/UX Designer
+              Software Developer & Web Developer
             </motion.p>
 
             <motion.p 
